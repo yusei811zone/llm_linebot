@@ -1,0 +1,2 @@
+# llm_linebot
+訓練好的模型及RAG做入linebot部分，可以做為智能醫生回答問題
